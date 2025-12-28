@@ -1,4 +1,4 @@
-import subprocess
+iimport subprocess
 
 service = "nginx"
 result = subprocess.run(
@@ -8,6 +8,6 @@ result = subprocess.run(
 )
 
 if result.stdout.strip() == "active":
-    print(f"{service} is running")
+    print(f"{service} is Active")
 else:
-    print(f"{service} is NOT running")
+    print(f"{service} is NOT Active")
